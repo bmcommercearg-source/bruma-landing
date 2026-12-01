@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "troquel": {
+      "type": "http",
+      "url": "https://troquel.ai/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TROQUEL_TOKEN:-placeholder}"
+      }
+    }
+  }
+}
